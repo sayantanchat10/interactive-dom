@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive DOM</title>
+  <style>
+    #output-div {
+      width: 300px;
+      height: 150px;
+      background-color: lightgray;
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Interactive DOM Manipulation</h2>
+
+  <!-- Color input -->
+  <input type="text" id="color-input" placeholder="Enter background color" />
+  <button id="change-bg-btn">Change Background</button>
+  <br><br>
+
+  <!-- Text input -->
+  <input type="text" id="text-input" placeholder="Enter text content" />
+  <button id="update-text-btn">Update Text</button>
+
+  <!-- Output div -->
+  <div id="output-div">This is the default text.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
